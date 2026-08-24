@@ -1,0 +1,141 @@
+body
+{
+    font-family: Montserrat, sans-serif;
+    background-color: #0b1220;
+    color: #e8f1ff;
+    margin: 0;
+    min-height: 100vh;  
+}
+
+main
+{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px;
+    text-align: center;
+}
+
+header
+{
+    padding: 30px;
+    text-align: center;
+    background-color: #101d33;
+    border-bottom: 2px solid #2d8cff;    
+}
+
+header h1
+{
+    margin: 0;
+    font-size: 40px;
+    color: #5cc8ff;
+}
+
+#divQuestion
+{
+    margin: 30px 0;
+    padding: 25px;
+    font-size: 24px;
+    text-align: center;
+    background-color: #101d33;
+    border-radius: 10px;
+    border: 1px solid #2d8cff;
+}
+
+#divAnswers
+{
+    margin: 20px 0;
+}
+
+#divAnswers label
+{
+    display: block;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #101d33;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#divAnswers label:hover
+{
+    background-color: #1769aa;
+}
+
+#btnTopic
+{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+#btnTopic button
+{
+    padding: 20px 40px;
+    font-size: 20px;
+    width: 180px;
+} 
+
+button
+{
+    padding: 15px 25px;
+    margin: 10px;
+    font-size: 17px;
+    color: white;
+    background-color: #1769aa;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover
+{
+    background-color: #2185d0;
+    transform: scale(1.03);
+}
+
+#divScore
+{
+    position: absolute;
+    top: 150px;
+    left: 20px;
+}
+
+#btnDifficulty
+{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px 0 25px 0;
+}
+
+#btnDifficulty button
+{
+    padding: 10px 25px;
+    margin: 5px;
+    font-size: 15px;
+    border-radius: 20px;
+    background-color: #101d33;
+    border: 1px solid #2d8cff;
+}
+
+#btnDifficulty button:hover
+{
+    background-color: #1769aa;
+    transform: scale(1.05);
+}
+
+#divXP
+{
+    position: absolute;
+    top: 150px;
+    right: 20px;
+}
+
+#divTimer
+{
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 20px;
+}
