@@ -30,6 +30,82 @@ header h1
     color: #5cc8ff;
 }
 
+/* Menu button - hidden on desktop */
+#btnMenu
+{
+    display: none;
+    background: none;
+    color: #5cc8ff;
+    border: none;
+    cursor: pointer;
+    font-size: x-large;
+}
+
+/* Navigation menu - desktop */
+#navLinks
+{
+    display: block;
+}
+
+#navLinks ul
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 15px;
+}
+
+#navLinks a
+{
+    color: #e8f1ff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+}
+
+#navLinks a:hover
+{
+    color: #5cc8ff;
+}
+
+/* Mobile menu */
+@media (max-width: 600px)
+{
+    #navLinks ul
+    {
+        text-align: left;
+        display: block;
+    }
+
+    #navLinks li a
+    {
+        background-color: #101d33;
+        color: #e8f1ff;
+        padding: 12px;
+        display: block;
+    }
+
+    #btnMenu
+    {
+        display: block;
+    }
+
+    #navLinks
+    {
+        display: none;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    #navLinks.show
+    {
+        display: block;
+    }
+}
+
 #divQuestion
 {
     margin: 30px 0;
@@ -68,12 +144,55 @@ header h1
     gap: 15px;
 }
 
+/* programming language buttons */
 #btnTopic button
 {
     padding: 20px 40px;
     font-size: 20px;
     width: 180px;
-} 
+    color: #0b1220;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* JavaScript - yellow */
+#btnJavaScript
+{
+    background-color: #f0d44a;
+}
+
+#btnJavaScript:hover
+{
+    background-color: #ffe878;
+    box-shadow: 0 0 15px #f0d44a;
+    transform: scale(1.05);
+}
+
+/* HTML - orange */
+#btnHTML
+{
+    background-color: #e87532;
+}
+
+#btnHTML:hover
+{
+    background-color: #ff9a61;
+    box-shadow: 0 0 15px #e87532;
+    transform: scale(1.05);
+}
+
+/* CSS - green */
+#btnCSS
+{
+    background-color: #38a66a;
+}
+
+#btnCSS:hover
+{
+    background-color: #65d995;
+    box-shadow: 0 0 15px #38a66a;
+    transform: scale(1.05);
+}
 
 button
 {
@@ -94,13 +213,9 @@ button:hover
     transform: scale(1.03);
 }
 
-#divScore
-{
-    position: absolute;
-    top: 150px;
-    left: 20px;
-}
 
+
+/* difficulty button container */
 #btnDifficulty
 {
     display: flex;
@@ -109,33 +224,344 @@ button:hover
     margin: 10px 0 25px 0;
 }
 
+/* difficulty buttons */
 #btnDifficulty button
 {
     padding: 10px 25px;
     margin: 5px;
     font-size: 15px;
     border-radius: 20px;
-    background-color: #101d33;
-    border: 1px solid #2d8cff;
+    font-weight: bold;
+    color: #0b1220;
+    transition: 0.3s;
 }
 
-#btnDifficulty button:hover
+/* Easy - light blue */
+#btnEasy
 {
-    background-color: #1769aa;
+    background-color: #8acbfa;
+}
+
+#btnEasy:hover
+{
+    background-color: #b5e1ff;
+    box-shadow: 0 0 15px #8acbfa;
     transform: scale(1.05);
 }
 
-#divXP
+/* Medium - medium blue */
+#btnMedium
 {
-    position: absolute;
-    top: 150px;
-    right: 20px;
+    background-color: #398bd1;
 }
 
-#divTimer
+#btnMedium:hover
 {
-    text-align: center;
-    font-size: 24px;
+    background-color: #65b4f5;
+    box-shadow: 0 0 15px #398bd1;
+    transform: scale(1.05);
+}
+
+/* Hard - dark blue */
+#btnHard
+{
+    background-color: #174b80;
+    color: white;
+}
+
+#btnHard:hover
+{
+    background-color: #2469a8;
+    box-shadow: 0 0 15px #398bd1;
+    transform: scale(1.05);
+}
+
+/* keep the selected language glowing */
+#btnJavaScript.active
+{
+    box-shadow: 0 0 15px #f0d44a;
+    border: 2px solid #ffe878;
+}
+
+#btnHTML.active
+{
+    box-shadow: 0 0 15px #e87532;
+    border: 2px solid #ff9a61;
+}
+
+#btnCSS.active
+{
+    box-shadow: 0 0 15px #38a66a;
+    border: 2px solid #65d995;
+}
+
+/* keep the selected difficulty glowing */
+#btnEasy.active
+{
+    box-shadow: 0 0 15px #8acbfa;
+    border: 2px solid #b5e1ff;
+}
+
+#btnMedium.active
+{
+    box-shadow: 0 0 15px #398bd1;
+    border: 2px solid #65b4f5;
+}
+
+#btnHard.active
+{
+    box-shadow: 0 0 15px #398bd1;
+    border: 2px solid #65b4f5;
+}
+
+/* container for the game stats */
+#gameStats
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 900px;
+    margin: 25px auto;
+    gap: 20px;
+}
+
+/* style for score, timer, and XP */
+#divScore,
+#divTimer,
+#divXP
+{
+    background-color: #101d33;
+    border: 1px solid #2d8cff;
+    border-radius: 12px;
+    padding: 18px 25px;
+    min-width: 130px;
+    color: #5cc8ff;
+    font-size: 22px;
     font-weight: bold;
-    margin: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+
+/* // **************************THIS IS FOR SURVEY BUTTONS**************************************** */
+.block
+{
+    display: block;
+}
+
+.hidden
+{
+    display: none;
+}
+
+/* ************************ THIS IS FOR MY STATS PAGE ************************ */
+
+/* Stats page heading */
+main h2
+{
+    color: #5cc8ff;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Stats introduction */
+main p
+{
+    color: #e8f1ff;
+    margin-bottom: 30px;
+}
+
+/* Remove the default bullet points */
+#ulStats
+{
+    list-style: none;
+    padding: 0;
+    margin: 30px auto;
+    max-width: 700px;
+}
+
+/* Individual player stat cards */
+#ulStats li
+{
+    background-color: #101d33;
+    border: 1px solid #2d8cff;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 15px;
+    color: #e8f1ff;
+    font-size: 17px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+/* Hover effect for player cards */
+#ulStats li:hover
+{
+    background-color: #172b49;
+    border-color: #5cc8ff;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(45, 140, 255, 0.2);
+}
+
+/* ************************ QUIZ RESULTS ************************ */
+
+/* main quiz results container */
+.quizResults
+{
+    background-color: #101d33;
+    border: 1px solid #2d8cff;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 650px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* quiz results heading */
+.quizResults h3
+{
+    color: #5cc8ff;
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* individual quiz result lines */
+.quizResults p
+{
+    color: #e8f1ff;
+    font-size: 17px;
+    padding: 10px;
+    margin: 8px 0;
+    background-color: #172b49;
+    border-radius: 8px;
+}
+
+/* ************************ QUESTION REVIEW ************************ */
+
+/* container for all missed questions */
+.questionReview
+{
+    max-width: 650px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+/* question review heading */
+.questionReview h3
+{
+    color: #5cc8ff;
+    font-size: 23px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* individual missed question card */
+.reviewCard
+{
+    background-color: #101d33;
+    border: 1px solid #2d8cff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* missed question text */
+.reviewQuestion
+{
+    color: #e8f1ff;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+/* correct answer text */
+.reviewAnswer
+{
+    color: #5cc8ff;
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+/* ************************ PERFECT SCORE ************************ */
+
+/* message displayed when all answers are correct */
+.perfectScore
+{
+    background-color: #101d33;
+    border: 1px solid #5cc8ff;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 650px;
+    text-align: center;
+}
+
+/* perfect score heading */
+.perfectScore h3
+{
+    color: #5cc8ff;
+    font-size: 24px;
+    margin-top: 0;
+}
+
+/* perfect score message */
+.perfectScore p
+{
+    color: #e8f1ff;
+    font-size: 17px;
+}
+
+
+/* ************************ BEHIND THE CODE ************************ */
+
+/* container for all technology cards */
+#techCards
+{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 900px;
+    margin: 25px auto;
+}
+
+/* individual technology cards */
+.codeCard
+{
+    background-color: #101d33;
+    border: 1px solid #2d8cff;
+    border-radius: 12px;
+    padding: 12px 18px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* card headings */
+.codeCard h3
+{
+    color: #5cc8ff;
+    margin: 5px;
+}
+
+/* card paragraph text */
+.codeCard p
+{
+    color: #e8f1ff;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+/* adjust cards for smaller screens */
+@media (max-width: 650px)
+{
+    #techCards
+    {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }

@@ -1,0 +1,23 @@
+[
+    {
+        "player": "Franky Smith",
+        "gamesPlayed": 5,
+        "totalScore": 420,
+        "totalXP": 850,
+        "level": 3
+    },
+    {
+        "player": "Anna Johnson",
+        "gamesPlayed": 8,
+        "totalScore": 670,
+        "totalXP": 1200,
+        "level": 5
+    },
+    {
+        "player": "Kim Lee",
+        "gamesPlayed": 3,
+        "totalScore": 250,
+        "totalXP": 500,
+        "level": 2
+    }
+]
