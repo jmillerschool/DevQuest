@@ -407,6 +407,49 @@ main p
     box-shadow: 0 6px 18px rgba(45, 140, 255, 0.2);
 }
 
+/* MySQL Database Records */
+.mysql-records {
+    margin-top: 35px;
+    padding: 20px;
+    background-color: #101d33;
+    border: 1px solid #35465f;
+    border-radius: 10px;
+}
+
+.mysql-records h2 {
+    color: #a3bda5;
+    margin-bottom: 8px;
+}
+
+.mysql-records p {
+    color: #aab7c9;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* MySQL table */
+.mysql-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #e5eaf2;
+}
+
+.mysql-table th {
+    background-color: #1b2c45;
+    color: #a3bda5;
+    padding: 12px;
+    text-align: left;
+}
+
+.mysql-table td {
+    padding: 12px;
+    border-bottom: 1px solid #35465f;
+}
+
+.mysql-table tbody tr:hover {
+    background-color: #1b2c45;
+}
+
 /* ************************ QUIZ RESULTS ************************ */
 
 /* main quiz results container */

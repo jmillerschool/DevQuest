@@ -347,13 +347,30 @@ function submitStart()
             // loop through each question saved in the incorrectQuestionList array
             incorrectQuestionList.forEach(function(item)
             {
-                // add a card showing the missed question and correct answer
-                divAnswers.innerHTML +=
-                    "<div class='reviewCard'>" +
-                        "<p class='reviewQuestion'>" + item.question + "</p>" +
-                        "<p class='reviewAnswer'>Correct Answer: " + item.correctAnswer + "</p>" +
-                    "</div>"
-                ;
+                // create a card for the missed question
+                let reviewCard = document.createElement("div");
+                reviewCard.className = "reviewCard";
+
+                // create a paragraph for the question
+                let reviewQuestion = document.createElement("p");
+                reviewQuestion.className = "reviewQuestion";
+
+                // textContent displays the question as text, not HTML
+                reviewQuestion.textContent = item.question;
+
+                // create a paragraph for the correct answer
+                let reviewAnswer = document.createElement("p");
+                reviewAnswer.className = "reviewAnswer";
+
+                // textContent prevents HTML tags from being interpreted
+                reviewAnswer.textContent = "Correct Answer: " + item.correctAnswer;
+
+                // put both paragraphs inside the review card
+                reviewCard.appendChild(reviewQuestion);
+                reviewCard.appendChild(reviewAnswer);
+
+                // add the completed card to the answer container
+                divAnswers.appendChild(reviewCard);
             });
 
             // close the question review container
